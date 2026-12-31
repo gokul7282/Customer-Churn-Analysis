@@ -2,7 +2,7 @@
 
 An end-to-end **Customer Churn Analysis project** built using **Python and Microsoft Power BI** to identify customer churn patterns, analyze customer behavior, and generate business insights that help improve customer retention and reduce churn.
 
-![Customer Overview Dashboard](Customer-Churn-Analytics/Screenshot/01_Customer_Overview.png)
+![Customer Overview Dashboard](Customer-Churn-Analytics/Screenshot/01.png)
 
 ## 📌 Project Overview
 
@@ -26,9 +26,9 @@ Customer churn is one of the biggest challenges for subscription-based businesse
 - Churn Behavior Analysis
 - Customer Retention Analysis
 
-![Churn Analysis Dashboard](Customer-Churn-Analytics/Screenshot/02_Churn_Analysis.png)
+![Churn Analysis Dashboard](Customer-Churn-Analytics/Screenshot/02.png)
 
-![Retention Analysis Dashboard](Customer-Churn-Analytics/Screenshot/03_Retention_Analysis.png)
+![Retention Analysis Dashboard](Customer-Churn-Analytics/Screenshot/03.png)
 
 ## 🔍 Key Insights
 
